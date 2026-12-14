@@ -1,35 +1,82 @@
-JOBAGENT
-Job search for people in Israel who work outside high-tech
-Choose the work you do and the town you live in, or upload your CV, and JobAgent lists the openings that fit, near you.
-Status: in development. The site is being tested by a small group of users and is not yet open to the public.
-Who it is for
-People looking for work in trades, healthcare, banking, law, retail, hospitality, transport, education and public service, in every district of Israel.
-	•	Electricians and plumbers
-	•	Nurses and pharmacists
-	•	Bank clerks
-	•	Lawyers and accountants
-	•	Cashiers and store managers
-	•	Cooks and restaurant staff
-	•	Drivers
-	•	Teachers and kindergarten staff
-	•	Social workers
-	•	Security guards
-Where the jobs come from
-	•	Employers' own career pages, read at a polite pace.
-	•	The Israeli Employment Service (Taasuka).
-	•	Job search services through their official APIs. Every result links to the original ad.
-What a jobseeker gets
-	•	A list of openings in their district that fit their kind of work and experience, without the same ad twice.
-	•	Ready searches on the country's job boards, filled in with their kind of work and town.
-	•	A place to keep track of the jobs they applied to, and alerts by e-mail when new jobs appear.
-How it works
-	•	JobAgent never applies for jobs or contacts employers on anyone's behalf. The jobseeker decides and applies.
-	•	It reads only public pages and official feeds. It does not get around logins, CAPTCHAs or other access limits.
-	•	Personal details are not sold. A search through a job search service sends it only what its terms require: the visitor's IP address and browser.
-JobAgent בעברית
-אתר לחיפוש עבודה למי שעובד מחוץ להייטק: בעלי מקצוע, בריאות, בנקאות, משפטים, קמעונאות, מסעדנות, תחבורה, חינוך ושירות ציבורי, בכל מחוזות הארץ.
-	•	בוחרים סוג עבודה ועיר, או מעלים קורות חיים, ומקבלים את המשרות המתאימות באזור.
-	•	המשרות מגיעות מדפי הקריירה של המעסיקים, משירות התעסוקה ומשירותי חיפוש רשמיים.
-	•	האתר לא מגיש מועמדות ולא פונה למעסיקים בשם אף אחד.
-סטטוס: בפיתוח ובבדיקה עם קבוצה קטנה של משתמשים, עדיין לא פתוח לציבור.
-JobAgent · Israel · 2026
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JobAgent – job search for non-tech work in Israel</title>
+<meta name="description" content="JobAgent is a job-search site for people in Israel looking for non-tech work: trades, healthcare, banking, law, retail, hospitality, transport and education.">
+<style>
+  :root { --ink: #1d2433; --muted: #5b6475; --line: #e3e7ee; --accent: #1f6f5c; --soft: #f3f7f5; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: var(--ink); background: #fff; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+  .brand { font-size: 15px; font-weight: 700; letter-spacing: .04em; color: var(--accent); text-transform: uppercase; }
+  h1 { font-size: 32px; line-height: 1.25; margin: 8px 0 12px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  p { margin: 0 0 12px; }
+  .lead { font-size: 19px; color: var(--muted); }
+  .status { background: var(--soft); border: 1px solid #cfe3db; border-radius: 10px; padding: 14px 18px; margin: 24px 0 0; }
+  .status b { color: var(--accent); }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  li { margin: 4px 0; }
+  .kinds { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+  .kinds li { border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: 15px; margin: 0; }
+  .he { direction: rtl; text-align: right; border-top: 1px solid var(--line); margin-top: 44px; padding-top: 8px; }
+  .he ul { padding-left: 0; padding-right: 22px; }
+  footer { margin-top: 44px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">JobAgent</div>
+    <h1>Job search for people in Israel who work outside high-tech</h1>
+    <p class="lead">Choose the work you do and the town you live in, or upload your CV, and JobAgent lists the openings that fit, near you.</p>
+    <p class="status"><b>Status:</b> in development. The site is being tested by a small group of users and is not yet open to the public.</p>
+  </header>
+
+  <h2>Who it is for</h2>
+  <p>People looking for work in trades, healthcare, banking, law, retail, hospitality, transport, education and public service, in every district of Israel.</p>
+  <ul class="kinds">
+    <li>Electricians and plumbers</li><li>Nurses and pharmacists</li><li>Bank clerks</li><li>Lawyers and accountants</li>
+    <li>Cashiers and store managers</li><li>Cooks and restaurant staff</li><li>Drivers</li><li>Teachers and kindergarten staff</li>
+    <li>Social workers</li><li>Security guards</li>
+  </ul>
+
+  <h2>Where the jobs come from</h2>
+  <ul>
+    <li>Employers' own career pages, read at a polite pace.</li>
+    <li>The Israeli Employment Service (Taasuka).</li>
+    <li>Job search services through their official APIs. Every result links to the original ad.</li>
+  </ul>
+
+  <h2>What a jobseeker gets</h2>
+  <ul>
+    <li>A list of openings in their district that fit their kind of work and experience, without the same ad twice.</li>
+    <li>Ready searches on the country's job boards, filled in with their kind of work and town.</li>
+    <li>A place to keep track of the jobs they applied to, and alerts by e-mail when new jobs appear.</li>
+  </ul>
+
+  <h2>How it works</h2>
+  <ul>
+    <li>JobAgent never applies for jobs or contacts employers on anyone's behalf. The jobseeker decides and applies.</li>
+    <li>It reads only public pages and official feeds. It does not get around logins, CAPTCHAs or other access limits.</li>
+    <li>Personal details are not sold. A search through a job search service sends it only what its terms require: the visitor's IP address and browser.</li>
+  </ul>
+
+  <section class="he" lang="he">
+    <h2>JobAgent בעברית</h2>
+    <p>אתר לחיפוש עבודה למי שעובד מחוץ להייטק: בעלי מקצוע, בריאות, בנקאות, משפטים, קמעונאות, מסעדנות, תחבורה, חינוך ושירות ציבורי, בכל מחוזות הארץ.</p>
+    <ul>
+      <li>בוחרים סוג עבודה ועיר, או מעלים קורות חיים, ומקבלים את המשרות המתאימות באזור.</li>
+      <li>המשרות מגיעות מדפי הקריירה של המעסיקים, משירות התעסוקה ומשירותי חיפוש רשמיים.</li>
+      <li>האתר לא מגיש מועמדות ולא פונה למעסיקים בשם אף אחד.</li>
+    </ul>
+    <p><b>סטטוס:</b> בפיתוח ובבדיקה עם קבוצה קטנה של משתמשים, עדיין לא פתוח לציבור.</p>
+  </section>
+
+  <footer>JobAgent · Israel · 2026</footer>
+</main>
+</body>
+</html>
